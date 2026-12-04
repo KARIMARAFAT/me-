@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>١٧ ديسمبر ❤️</title>
+    
+    <!-- Google Fonts: Amiri for Poetic Editorial Headers & Cairo for Clean UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        alabaster: '#FAF6F0',
+                        paper: '#F4EDE2',
+                        blush: '#E8C3B9',
+                        blushDark: '#D4A396',
+                        burgundy: '#7A2E3A',
+                        burgundyLight: '#964350',
+                        gold: '#C59B5F',
+                        goldLight: '#DFC48C',
+                    },
+                    fontFamily: {
+                        amiri: ['Amiri', 'serif'],
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'paper': '0 10px 30px -5px rgba(122, 46, 58, 0.08), 0 4px 12px -2px rgba(122, 46, 58, 0.04)',
+                        'polaroid': '0 14px 28px rgba(122, 46, 58, 0.12), 0 5px 10px rgba(122, 46, 58, 0.06)',
+                        'key': '0 4px 0 #C59B5F, 0 6px 12px rgba(122, 46, 58, 0.12)',
+                        'key-active': '0 1px 0 #C59B5F, 0 2px 4px rgba(122, 46, 58, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Analog Paper Grain & Tactile Styling */
+        body {
+            background-color: #FAF6F0;
+            color: #4A1C24;
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Subtle organic paper fiber texture via CSS radial/noise pattern */
+        .paper-texture {
+            background-color: #FAF6F0;
+            background-image: 
+                radial-gradient(rgba(197, 160, 89, 0.08) 1px, transparent 0),
+                radial-gradient(rgba(58, 29, 36, 0.03) 1px, transparent 0);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+
+        /* Washi Tape Effect */
+        .washi-tape {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-2deg);
+            width: 84px;
+            height: 24px;
+            background: rgba(232, 195, 185, 0.75);
+            border-left: 1px dashed rgba(58, 29, 36, 0.15);
+            border-right: 1px dashed rgba(58, 29, 36, 0.15);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+            z-index: 10;
+            backdrop-filter: blur(2px);
+        }
+
+        /* Keypad Shake Animation */
+        @keyframes gentleShake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-8px); }
+            40% { transform: translateX(8px); }
+            60% { transform: translateX(-5px); }
+            80% { transform: translateX(5px); }
+        }
+        .animate-shake {
+            animation: gentleShake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+        }
+
+        /* Envelope Flap & Letter Transition */
+        .envelope-wrapper {
+            perspective: 1000px;
+        }
+        .envelope-flap {
+            transform-origin: top;
+            transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.3s;
+        }
+        .envelope-open .envelope-flap {
+            transform: rotateX(180deg);
+            z-index: 1;
+        }
+        .letter-sheet {
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Candle Flame Animation */
+        @keyframes flicker {
+            0%, 100% { transform: scale(1) rotate(-1deg); opacity: 0.95; }
+            25% { transform: scale(1.06, 0.95) rotate(1.5deg); opacity: 1; }
+            50% { transform: scale(0.95, 1.05) rotate(-1.5deg); opacity: 0.9; }
+            75% { transform: scale(1.03, 0.98) rotate(1deg); opacity: 1; }
+        }
+        .candle-flame {
+            animation: flicker 1.8s infinite ease-in-out;
+            transform-origin: bottom center;
+        }
+
+        /* Smoke rise after blowing out candle */
+        @keyframes smokeRise {
+            0% { opacity: 0.7; transform: translateY(0) scale(0.8); }
+            100% { opacity: 0; transform: translateY(-35px) scale(1.8); }
+        }
+        .smoke-puff {
+            animation: smokeRise 1.6s ease-out forwards;
+        }
+
+        /* Vinyl Spin */
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .vinyl-spinning {
+            animation: spinSlow 6s linear infinite;
+        }
+
+        /* Smooth Fade Transitions */
+        .screen-transition {
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF6F0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4A396;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="paper-texture min-h-screen selection:bg-blush selection:text-burgundy">
+
+    <!-- Subtle Floating Gold Dust / Petals Canvas -->
+    <canvas id="ambientCanvas" class="fixed inset-0 pointer-events-none z-40"></canvas>
+
+    <!-- Background Media Player for "أنا وهي وزيها مين" (Kept 1x1 opacity-0 so mobile Safari/Chrome allow audio playback) -->
+    <video id="bgSongPlayer" playsinline webkit-playsinline loop preload="auto" style="position:fixed; bottom:0; right:0; width:1px; height:1px; opacity:0.01; pointer-events:none; z-index:-1;">
+        <source src="WhatsApp%20Video%202026-12-04%20at%207.42.21%20PM.mp4" type="video/mp4">
+        <source src="song.mp4" type="video/mp4">
+        <source src="video_1.mp4" type="video/mp4">
+        <source src="song.mp3" type="audio/mpeg">
+    </video>
+
+    <!-- Minimal Music-Box Vinyl Widget (Floating Bottom Left) -->
+    <div id="musicWidget" class="fixed bottom-5 left-5 z-50 flex items-center gap-2 bg-alabaster/95 backdrop-blur-md border border-gold/50 px-3.5 py-2 rounded-full shadow-paper transition-all duration-300 hover:border-gold">
+        <button id="toggleMusicBtn" onclick="toggleSong()" aria-label="تشغيل أو إيقاف الأغنية" class="flex items-center gap-2.5 focus:outline-none">
+            <div id="vinylDisc" class="w-8 h-8 rounded-full bg-burgundy border-2 border-gold flex items-center justify-center relative shadow-inner">
+                <div class="w-2.5 h-2.5 rounded-full bg-blush border border-gold"></div>
+            </div>
+            <div class="text-right">
+                <p id="musicStatusText" class="text-xs font-bold text-burgundy leading-tight">أنا وهي وزيها مين ♫</p>
+                <p id="musicSubText" class="text-[10px] text-burgundyLight">دوسي هنا عشان تشغليها</p>
+            </div>
+        </button>
+        <!-- Audio/Video File Picker -->
+        <label for="customSongUpload" title="اختيار فيديو الأغنية من جهازك" class="mr-1 px-2 py-1 rounded-full bg-blush/45 hover:bg-blush/75 text-burgundy cursor-pointer transition-colors flex items-center gap-1 text-[10px] font-semibold border border-gold/30">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/></svg>
+            <span id="pickSongLabel">الأغنية</span>
+        </label>
+        <input type="file" id="customSongUpload" accept="audio/*,video/*" class="hidden" onchange="handleCustomSongUpload(event)">
+    </div>
+
+    <!-- Custom Toast / Notification Banner (No alert() used) -->
+    <div id="toastBanner" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-3">
+        <div class="bg-burgundy text-alabaster px-5 py-2.5 rounded-full shadow-lg border border-gold/50 text-xs sm:text-sm font-medium flex items-center gap-2">
+            <span class="text-gold">✦</span>
+            <span id="toastMessage">تم الحفظ بنجاح</span>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 1. THE SECRET KEEPSAKE LOCK SCREEN (بوابة الذكريات)                   -->
+    <!-- ===================================================================== -->
+    <section id="lockScreen" class="screen-transition min-h-screen flex flex-col items-center justify-center px-4 py-8 relative z-10">
+        
+        <!-- Outer Vintage Keepsake Frame -->
+        <div id="lockCard" class="w-full max-w-md bg-paper/95 border border-gold/50 rounded-3xl p-6 sm:p-8 shadow-paper relative">
+            
+            <!-- Corner Brass Decorative Accents -->
+            <div class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-gold/60 rounded-tr-md"></div>
+            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-gold/60 rounded-tl-md"></div>
+            <div class="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-gold/60 rounded-br-md"></div>
+            <div class="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-gold/60 rounded-bl-md"></div>
+
+            <!-- Header Date Stamp -->
+            <div class="text-center mb-5">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-blush/35 border border-gold/30 text-xs font-semibold text-burgundy tracking-wide mb-2">
+                    ١٧ ديسمبر ✨
+                </span>
+                <h1 class="font-amiri text-2xl sm:text-3xl font-bold text-burgundy">
+                    حاجة بسيطة ليكي
+                </h1>
+            </div>
+
+            <!-- Childhood Baby Portrait Keepsake Frame -->
+            <div class="relative mx-auto w-36 h-36 sm:w-40 sm:h-40 mb-4 group">
+                <div class="washi-tape"></div>
+                <div class="w-full h-full rounded-full p-1.5 bg-alabaster border-2 border-gold shadow-md overflow-hidden relative">
+                    <img id="babyPortraitImg" src="WhatsApp Image 2026-12-04 at 7.15.08 PM.jpeg" onerror="this.onerror=null; this.src=DEFAULT_BABY_PORTRAIT;" alt="صورة الطفولة" class="w-full h-full object-cover rounded-full transition-transform duration-500 group-hover:scale-105" />
+                    
+                    <!-- Subtle Hover/Tap Upload Trigger for Customization -->
+                    <label for="babyPhotoUpload" title="تغيير صورة الطفولة" class="absolute inset-0 bg-burgundy/55 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full flex flex-col items-center justify-center text-alabaster cursor-pointer text-xs font-medium p-2 text-center">
+                        <svg class="w-5 h-5 mb-1 text-goldLight" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        <span>تغيير الصورة</span>
+                    </label>
+                    <input type="file" id="babyPhotoUpload" accept="image/*" class="hidden" onchange="handleBabyPhotoChange(event)">
+                </div>
+            </div>
+
+            <!-- Poetic Caption under Childhood Photo -->
+            <p class="font-amiri text-center text-lg sm:text-xl text-burgundy/90 italic mb-5">
+                "من أول ضحكة في الدنيا.. لحد النهاردة وإنتِ أحلى حاجة فيها"
+            </p>
+
+            <!-- PIN Indicator Dots (4 Digits: 1-7-1-2) -->
+            <div class="flex flex-col items-center mb-4">
+                <div id="pinDotsContainer" class="flex items-center justify-center gap-4 mb-2" dir="ltr">
+                    <div class="pin-dot w-4 h-4 rounded-full border-2 border-gold bg-alabaster transition-all duration-200"></div>
+                    <div class="pin-dot w-4 h-4 rounded-full border-2 border-gold bg-alabaster transition-all duration-200"></div>
+                    <div class="pin-dot w-4 h-4 rounded-full border-2 border-gold bg-alabaster transition-all duration-200"></div>
+                    <div class="pin-dot w-4 h-4 rounded-full border-2 border-gold bg-alabaster transition-all duration-200"></div>
+                </div>
+                
+                <!-- Dynamic Feedback / Hint Area -->
+                <p id="lockFeedback" class="text-xs font-medium text-burgundyLight min-h-[20px] text-center transition-all">
+                    اكتبي الباسورد عشان تفتحي
+                </p>
+            </div>
+
+            <!-- Tactile Ivory & Gold-Rimmed Numeric Keypad -->
+            <div class="grid grid-cols-3 gap-3 max-w-[260px] mx-auto mb-5" dir="ltr">
+                <button type="button" onclick="pressKey('1')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">1</button>
+                <button type="button" onclick="pressKey('2')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">2</button>
+                <button type="button" onclick="pressKey('3')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">3</button>
+                
+                <button type="button" onclick="pressKey('4')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">4</button>
+                <button type="button" onclick="pressKey('5')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">5</button>
+                <button type="button" onclick="pressKey('6')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">6</button>
+                
+                <button type="button" onclick="pressKey('7')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">7</button>
+                <button type="button" onclick="pressKey('8')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">8</button>
+                <button type="button" onclick="pressKey('9')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">9</button>
+                
+                <button type="button" onclick="clearPin()" aria-label="مسح" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-blush/30 border border-gold/50 text-burgundy font-cairo font-semibold text-xs shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/50">مسح</button>
+                <button type="button" onclick="pressKey('0')" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-alabaster border border-gold/60 text-burgundy font-cairo font-bold text-lg shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/20">0</button>
+                <button type="button" onclick="deleteLastDigit()" aria-label="حذف رقم" class="keypad-btn h-12 sm:h-13 rounded-2xl bg-blush/30 border border-gold/50 text-burgundy flex items-center justify-center shadow-key active:shadow-key-active active:translate-y-[3px] transition-all hover:bg-blush/50">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2M3 12l6.414 6.414a2 2 0 001.414.586H19a2 2 0 002-2V7a2 2 0 00-2-2h-8.172a2 2 0 00-1.414.586L3 12z"/></svg>
+                </button>
+            </div>
+
+            <!-- Subtle Hint Trigger -->
+            <div class="text-center">
+                <button type="button" onclick="toggleHint()" class="inline-flex items-center gap-1.5 text-xs text-burgundyLight hover:text-burgundy transition-colors underline decoration-gold/60 underline-offset-4">
+                    <span>ناسية الباسورد؟ دوسي هنا 🤍</span>
+                </button>
+                <p id="hintText" class="hidden mt-2 text-xs text-burgundy bg-blush/30 border border-gold/30 rounded-xl py-1.5 px-3">
+                    تاريخ عيد ميلادك يا قمر (يوم وشهر) 😉
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 2. MAIN SURPRISE EXPERIENCE (رحلة ١٧ ديسمبر)                         -->
+    <!-- ===================================================================== -->
+    <main id="mainExperience" class="hidden opacity-0 screen-transition max-w-3xl mx-auto px-4 sm:px-6 pt-10 pb-28 relative z-10">
+
+        <!-- Top Editorial Ornamental Header -->
+        <header class="text-center mb-12">
+            <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-paper border border-gold/50 shadow-sm mb-5">
+                <span class="w-2 h-2 rounded-full bg-gold"></span>
+                <span class="text-xs sm:text-sm font-semibold text-burgundy tracking-wide">١٧ ديسمبر • أحلى يوم في السنة</span>
+                <span class="w-2 h-2 rounded-full bg-gold"></span>
+            </div>
+
+            <h1 class="font-amiri text-3xl sm:text-5xl font-bold text-burgundy leading-snug mb-4">
+                كل سنة وإنتِ طيبة<br/>
+                <span class="text-burgundyLight">يا أغلى حاجة في حياتي</span>
+            </h1>
+
+            <p class="text-sm sm:text-base text-burgundy/85 max-w-lg mx-auto leading-relaxed">
+                النهاردة مش يوم عادي بالنسبالي.. النهاردة اليوم اللي الدنيا نورت فيه بوجودك، ومفيش حاجة في الدنيا تساوي ضحكتك دي.
+            </p>
+
+            <!-- Live Birthday / Celebration Counter Card -->
+            <div class="mt-8 bg-paper/90 border border-gold/40 rounded-2xl p-4 sm:p-5 max-w-md mx-auto shadow-paper">
+                <p id="counterLabel" class="text-xs font-semibold text-burgundyLight mb-3">
+                    باقي على يومك الحلو ❤️
+                </p>
+                <div class="grid grid-cols-4 gap-2 text-center" dir="ltr">
+                    <div class="bg-alabaster rounded-xl py-2.5 px-1 border border-gold/30">
+                        <span id="countDays" class="block font-cairo font-bold text-lg sm:text-xl text-burgundy">00</span>
+                        <span class="text-[11px] text-burgundyLight">يوم</span>
+                    </div>
+                    <div class="bg-alabaster rounded-xl py-2.5 px-1 border border-gold/30">
+                        <span id="countHours" class="block font-cairo font-bold text-lg sm:text-xl text-burgundy">00</span>
+                        <span class="text-[11px] text-burgundyLight">ساعة</span>
+                    </div>
+                    <div class="bg-alabaster rounded-xl py-2.5 px-1 border border-gold/30">
+                        <span id="countMinutes" class="block font-cairo font-bold text-lg sm:text-xl text-burgundy">00</span>
+                        <span class="text-[11px] text-burgundyLight">دقيقة</span>
+                    </div>
+                    <div class="bg-alabaster rounded-xl py-2.5 px-1 border border-gold/30">
+                        <span id="countSeconds" class="block font-cairo font-bold text-lg sm:text-xl text-burgundy">00</span>
+                        <span class="text-[11px] text-burgundyLight">ثانية</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Divider -->
+        <div class="flex items-center justify-center gap-3 my-10 opacity-70">
+            <div class="h-[1px] w-16 bg-gold"></div>
+            <span class="text-gold text-sm">❦</span>
+            <div class="h-[1px] w-16 bg-gold"></div>
+        </div>
+
+        <!-- SECTION A: INTERACTIVE SEALED LOVE LETTER (جواب ليكي) -->
+        <section class="mb-16">
+            <div class="text-center mb-6">
+                <h2 class="font-amiri text-2xl sm:text-3xl font-bold text-burgundy">كلام ليكي من قلبي</h2>
+                <p class="text-xs sm:text-sm text-burgundyLight mt-1">دوسي على الجواب عشان تقريه</p>
+            </div>
+
+            <div class="max-w-xl mx-auto">
+                <!-- Closed Envelope State -->
+                <div id="closedEnvelope" onclick="openLoveLetter()" class="cursor-pointer group bg-paper border-2 border-gold/50 rounded-3xl p-8 sm:p-10 shadow-paper text-center relative overflow-hidden transition-all duration-500 hover:shadow-polaroid hover:-translate-y-1">
+                    <!-- Envelope Diagonal Lines -->
+                    <div class="absolute inset-0 pointer-events-none opacity-25">
+                        <svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 100">
+                            <line x1="0" y1="0" x2="50" y2="55" stroke="#C5A059" stroke-width="0.6"/>
+                            <line x1="100" y1="0" x2="50" y2="55" stroke="#C5A059" stroke-width="0.6"/>
+                            <line x1="0" y1="100" x2="42" y2="48" stroke="#C5A059" stroke-width="0.4"/>
+                            <line x1="100" y1="100" x2="58" y2="48" stroke="#C5A059" stroke-width="0.4"/>
+                        </svg>
+                    </div>
+
+                    <!-- Wax Seal Button -->
+                    <div class="relative z-10 inline-flex flex-col items-center">
+                        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-burgundy border-4 border-gold/80 shadow-lg flex items-center justify-center text-goldLight font-amiri text-2xl font-bold group-hover:scale-110 transition-transform duration-300">
+                            ١٧/١٢
+                        </div>
+                        <span class="mt-4 inline-block px-4 py-1 rounded-full bg-alabaster/90 border border-gold/40 text-xs font-semibold text-burgundy">
+                            افتحي الجواب 💌
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Opened Letter Sheet -->
+                <div id="openedLetter" class="hidden bg-alabaster border border-gold/60 rounded-3xl p-6 sm:p-10 shadow-polaroid relative">
+                    <div class="washi-tape"></div>
+
+                    <!-- Letter Header & Edit Toggle -->
+                    <div class="flex items-center justify-between border-b border-gold/30 pb-3 mb-5">
+                        <span class="text-xs font-semibold text-burgundyLight">١٧ ديسمبر 🤍</span>
+                        <button id="editLetterBtn" onclick="toggleEditLetter()" class="text-xs font-medium text-burgundy bg-blush/40 hover:bg-blush/70 px-3 py-1 rounded-full border border-gold/40 transition-colors">
+                            تعديل الكلام ✎
+                        </button>
+                    </div>
+
+                    <!-- Display Mode -->
+                    <div id="letterDisplay" class="font-amiri text-xl sm:text-2xl text-burgundy leading-[2] whitespace-pre-line">
+حبيبتي..
+كل سنة وإنتِ طيبة وبخير ودايماً منورة حياتي.
+في يوم زي النهاردة ١٧ ديسمبر، اتولدت أكتر إنسانة فرقت معايا وخلت لكل يوم معنى وطعم تاني.
+بجد اللحظة في وجودك بتساوي سنين، وضحكتك هي اللي بتهون عليا أي تعب في الدنيا.
+بتمنالك سنة جديدة كلها فرحة وراحة بال، ويارب نفضل مع بعض ونحتفل بعيد ميلادك العمر كله سوا.
+
+بحبك قد الدنيا ❤️
+                    </div>
+
+                    <!-- Edit Mode (Hidden by default) -->
+                    <div id="letterEditor" class="hidden">
+                        <textarea id="letterTextarea" rows="8" class="w-full bg-paper border border-gold rounded-2xl p-4 font-amiri text-lg sm:text-xl text-burgundy leading-relaxed focus:outline-none focus:ring-2 focus:ring-gold/50"></textarea>
+                        <div class="flex justify-end gap-2 mt-3">
+                            <button onclick="saveLetterText()" class="px-5 py-2 rounded-full bg-burgundy text-alabaster text-xs font-semibold hover:bg-burgundyLight transition-colors">
+                                حفظ ✓
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-3 border-t border-gold/20 flex justify-between items-center text-xs text-burgundyLight">
+                        <span>من قلبي ليكي</span>
+                        <button onclick="closeLoveLetter()" class="underline hover:text-burgundy">اقفلي الجواب</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION B: POLAROID MEMORY WALL (ألبوم ذكرياتنا) -->
+        <section class="mb-16">
+            <div class="text-center mb-8">
+                <h2 class="font-amiri text-2xl sm:text-3xl font-bold text-burgundy">أحلى صور ليكي ولينا</h2>
+                <p class="text-xs sm:text-sm text-burgundyLight mt-1">كل صورة هنا ليها معزة خاصة في قلبي</p>
+            </div>
+
+            <div id="polaroidGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-7 sm:gap-8 max-w-2xl mx-auto">
+                
+                <!-- Polaroid Card 1: Her Childhood Photo ("أجمل صورة في ألبومي كله") -->
+                <div class="bg-white p-3.5 pb-6 rounded-2xl shadow-polaroid border border-gold/30 transform sm:-rotate-2 hover:rotate-0 transition-transform duration-300 relative">
+                    <div class="washi-tape"></div>
+                    <div class="relative aspect-[4/3] bg-paper rounded-xl overflow-hidden mb-3 group border border-gold/20">
+                        <img id="polaroidImg3" src="WhatsApp Image 2026-12-04 at 7.15.08 PM.jpeg" onerror="this.onerror=null; this.src=DEFAULT_BABY_PORTRAIT;" alt="أجمل صورة في ألبومي كله" class="w-full h-full object-cover object-top" />
+                        <label for="uploadPolaroid3" class="absolute inset-0 bg-burgundy/50 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-alabaster cursor-pointer text-xs font-medium">
+                            <span>+ تغيير الصورة</span>
+                        </label>
+                        <input type="file" id="uploadPolaroid3" accept="image/*" class="hidden" onchange="updatePolaroidPhoto(event, 'polaroidImg3', 'polaroid_3')">
+                    </div>
+                    <div class="px-1">
+                        <span class="text-[11px] font-semibold text-gold block mb-0.5">وإنتِ صغننة</span>
+                        <p contenteditable="true" onblur="saveCaption('caption_3', this.innerText)" id="caption_3" class="font-amiri text-lg text-burgundy focus:outline-none focus:bg-blush/20 rounded px-1">أجمل صورة في ألبومي كله 🌸</p>
+                    </div>
+                </div>
+
+                <!-- Polaroid Card 2: Both Grown-Up Photos Side-by-Side ("في كل سنة.. سوا") -->
+                <div class="bg-white p-3.5 pb-6 rounded-2xl shadow-polaroid border border-gold/30 transform sm:rotate-2 hover:rotate-0 transition-transform duration-300 relative">
+                    <div class="washi-tape" style="transform: translateX(-50%) rotate(3deg);"></div>
+                    <div class="relative aspect-[4/3] bg-paper rounded-xl overflow-hidden mb-3 border border-gold/20">
+                        <!-- Dual Frame for Both Grown-Up Photos -->
+                        <div id="polaroid4DualWrap" class="grid grid-cols-2 gap-1 w-full h-full bg-alabaster p-1">
+                            <div class="relative w-full h-full overflow-hidden rounded-lg group/left">
+                                <img id="polaroidImg4Her" src="WhatsApp Image 2026-12-04 at 7.33.22 PM.jpeg" onerror="this.onerror=null; this.src=createPolaroidPlaceholder('صورتك وإحنا كبار', '🤍');" alt="صورتك وإحنا كبار" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover/left:scale-105" />
+                                <label for="uploadPolaroid4Her" class="absolute inset-0 bg-burgundy/50 opacity-0 group-hover/left:opacity-100 transition-opacity flex items-center justify-center text-alabaster cursor-pointer text-[11px] font-medium text-center px-1">
+                                    <span>تغيير صورتك</span>
+                                </label>
+                                <input type="file" id="uploadPolaroid4Her" accept="image/*" class="hidden" onchange="updateDualPolaroidPhoto(event, 'polaroidImg4Her', 'polaroid_4_her')">
+                            </div>
+                            <div class="relative w-full h-full overflow-hidden rounded-lg group/right">
+                                <img id="polaroidImg4Him" src="WhatsApp Image 2026-12-04 at 7.34.04 PM.jpeg" onerror="this.onerror=null; this.src=createPolaroidPlaceholder('صورتي وإحنا كبار', '✨');" alt="صورتي وإحنا كبار" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover/right:scale-105" />
+                                <label for="uploadPolaroid4Him" class="absolute inset-0 bg-burgundy/50 opacity-0 group-hover/right:opacity-100 transition-opacity flex items-center justify-center text-alabaster cursor-pointer text-[11px] font-medium text-center px-1">
+                                    <span>تغيير صورتي</span>
+                                </label>
+                                <input type="file" id="uploadPolaroid4Him" accept="image/*" class="hidden" onchange="updateDualPolaroidPhoto(event, 'polaroidImg4Him', 'polaroid_4_him')">
+                            </div>
+                        </div>
+
+                        <!-- Optional Single Combined Photo Mode -->
+                        <div id="polaroid4SingleWrap" class="hidden relative w-full h-full group/single">
+                            <img id="polaroidImg4" alt="صورنا وإحنا كبار مع بعض" class="w-full h-full object-cover" />
+                            <label for="uploadPolaroid4" class="absolute inset-0 bg-burgundy/50 opacity-0 group-hover/single:opacity-100 transition-opacity flex flex-col items-center justify-center text-alabaster cursor-pointer text-xs font-medium">
+                                <span>+ تغيير الصورة المجمعة</span>
+                            </label>
+                        </div>
+
+                        <!-- Heart Badge Linking Both Photos -->
+                        <div class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-alabaster/95 border border-gold shadow-sm flex items-center justify-center text-xs text-burgundy z-10">
+                            ❤️
+                        </div>
+
+                        <!-- Quick Upload Single Combined Photo Trigger -->
+                        <label for="uploadPolaroid4" title="رفع صورة واحدة تجمعنا" class="absolute bottom-2 left-2 z-20 bg-alabaster/90 hover:bg-alabaster text-burgundy border border-gold/50 rounded-full px-2.5 py-0.5 text-[10px] font-semibold shadow-sm cursor-pointer transition-all">
+                            صورة مجمعة +
+                        </label>
+                        <input type="file" id="uploadPolaroid4" accept="image/*" class="hidden" onchange="setCombinedPolaroid4(event)">
+                    </div>
+                    <div class="px-1">
+                        <span class="text-[11px] font-semibold text-gold block mb-0.5">أنا وهي وزيها مين</span>
+                        <p contenteditable="true" onblur="saveCaption('caption_4', this.innerText)" id="caption_4" class="font-amiri text-lg text-burgundy focus:outline-none focus:bg-blush/20 rounded px-1">في كل سنة.. سوا وإحنا كبار مع بعض 🤍</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Add Extra Memory Button -->
+            <div class="text-center mt-7">
+                <label for="addExtraMemoryInput" class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-paper hover:bg-blush/40 border border-gold/50 text-xs font-semibold text-burgundy cursor-pointer shadow-sm transition-all">
+                    <span>+ زودي صورة جديدة لينا</span>
+                </label>
+                <input type="file" id="addExtraMemoryInput" accept="image/*" class="hidden" onchange="addExtraPolaroidMemory(event)">
+            </div>
+        </section>
+
+        <!-- SECTION C: INTERACTIVE BIRTHDAY CAKE & WISH VOUCHER -->
+        <section class="mb-10">
+            <div class="bg-paper border border-gold/50 rounded-3xl p-7 sm:p-10 shadow-paper text-center max-w-xl mx-auto relative overflow-hidden">
+                <h2 class="font-amiri text-2xl sm:text-3xl font-bold text-burgundy mb-2">
+                    اتمني أمنية واطفي الشمعة
+                </h2>
+                <p id="cakeInstruction" class="text-xs sm:text-sm text-burgundyLight mb-8">
+                    غمضي عينك، اتمني اللي نفسك فيه السنة دي، وبعدين دوسي على الزرار
+                </p>
+
+                <!-- Aesthetic CSS-Crafted Vintage Birthday Cake -->
+                <div class="relative w-48 h-44 mx-auto mb-6 flex flex-col items-center justify-end">
+                    
+                    <!-- Candle & Flame -->
+                    <div class="relative flex flex-col items-center z-20 -mb-1">
+                        <!-- Flame -->
+                        <div id="candleFlame" class="candle-flame w-4 h-6 rounded-full bg-gradient-to-t from-amber-500 via-yellow-300 to-white shadow-[0_0_16px_rgba(245,158,11,0.85)] mb-0.5"></div>
+                        <!-- Smoke (Hidden until blown out) -->
+                        <div id="candleSmoke" class="hidden w-3 h-3 rounded-full bg-burgundy/25 blur-[2px] -mt-3 mb-1"></div>
+                        <!-- Wick -->
+                        <div class="w-0.5 h-2 bg-burgundy"></div>
+                        <!-- Gold Striped Candle Body -->
+                        <div class="w-3 h-11 rounded-t-sm bg-alabaster border border-gold/60 overflow-hidden flex flex-col justify-around">
+                            <div class="h-1.5 w-full bg-blush -rotate-12"></div>
+                            <div class="h-1.5 w-full bg-gold/60 -rotate-12"></div>
+                            <div class="h-1.5 w-full bg-blush -rotate-12"></div>
+                        </div>
+                    </div>
+
+                    <!-- Top Cake Tier -->
+                    <div class="w-32 h-12 bg-blush rounded-t-2xl border-x border-t border-gold/50 relative z-10 shadow-inner flex items-start justify-around overflow-hidden">
+                        <!-- Cream Drip -->
+                        <div class="w-5 h-4 bg-alabaster rounded-b-full"></div>
+                        <div class="w-6 h-5 bg-alabaster rounded-b-full"></div>
+                        <div class="w-5 h-3.5 bg-alabaster rounded-b-full"></div>
+                        <div class="w-6 h-4.5 bg-alabaster rounded-b-full"></div>
+                    </div>
+
+                    <!-- Bottom Cake Tier -->
+                    <div class="w-44 h-14 bg-burgundy rounded-t-xl border-x border-t border-gold/60 relative z-10 flex items-center justify-center">
+                        <span class="font-amiri text-goldLight text-sm tracking-widest">١٧ ديسمبر</span>
+                    </div>
+
+                    <!-- Vintage Gold Cake Stand -->
+                    <div class="w-52 h-2.5 bg-gold rounded-full shadow-md"></div>
+                    <div class="w-12 h-3 bg-gold/80"></div>
+                    <div class="w-24 h-2 bg-gold rounded-full"></div>
+                </div>
+
+                <!-- Blow Candle Action Button -->
+                <button id="blowCandleBtn" onclick="blowOutCandle()" class="px-7 py-3 rounded-full bg-burgundy text-alabaster font-cairo font-semibold text-sm shadow-md border border-gold/60 hover:bg-burgundyLight active:scale-95 transition-all">
+                    انفخي الشمعة 🎂
+                </button>
+
+                <!-- Revealed Golden Gift Voucher (Appears after blowing candle) -->
+                <div id="giftVoucher" class="hidden mt-8 transform transition-all duration-700">
+                    <div class="bg-alabaster border-2 border-dashed border-gold rounded-2xl p-5 sm:p-6 shadow-md relative">
+                        <span class="inline-block px-3 py-0.5 rounded-full bg-blush/50 text-burgundy text-[11px] font-bold mb-2">
+                            🎁 هديتك مستنياكي 🎁
+                        </span>
+                        <h3 class="font-amiri text-2xl font-bold text-burgundy mb-2">
+                            هديتك جاهزة ومستنياكي..
+                        </h3>
+                        <p class="text-xs sm:text-sm text-burgundy/80 leading-relaxed">
+                            أول ما نتقابل هديهالك بإيدي ❤️ كل سنة وإنتِ طيبة وبخير يا أغلى حد في حياتي.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Minimal Footer -->
+        <footer class="text-center text-xs text-burgundyLight/80 pt-4">
+            <p class="font-amiri text-base text-burgundy">كل سنة وإنتِ معايا • ١٧ ديسمبر 🤍</p>
+        </footer>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT LOGIC (Self-Contained, Clean & Bug-Free)                   -->
+    <!-- ===================================================================== -->
+    <script>
+        // ---------------------------------------------------------------------
+        // 1. DEFAULT KEEPSAKE SVG DATA URIs (Zero broken external images)
+        // ---------------------------------------------------------------------
+        const DEFAULT_BABY_PORTRAIT = "data:image/svg+xml;utf8," + encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+                <defs>
+                    <radialGradient id="bg" cx="50%" cy="40%" r="60%">
+                        <stop offset="0%" stop-color="#FDF8F2"/>
+                        <stop offset="100%" stop-color="#E8C3B9"/>
+                    </radialGradient>
+                </defs>
+                <rect width="200" height="200" fill="url(#bg)"/>
+                <circle cx="100" cy="100" r="88" fill="none" stroke="#C5A059" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <!-- Delicate Vintage Scarf / Bonnet Silhouette -->
+                <path d="M52 115 C52 60, 148 60, 148 115 C148 150, 128 168, 100 168 C72 168, 52 150, 52 115 Z" fill="#FAF6F0" stroke="#C5A059" stroke-width="2"/>
+                <!-- Soft Face -->
+                <circle cx="100" cy="108" r="34" fill="#F9E5DC"/>
+                <!-- Rosy Cheeks -->
+                <circle cx="83" cy="114" r="5" fill="#E8A598" opacity="0.55"/>
+                <circle cx="117" cy="114" r="5" fill="#E8A598" opacity="0.55"/>
+                <!-- Sweet Eyes -->
+                <circle cx="88" cy="103" r="3" fill="#3A1D24"/>
+                <circle cx="112" cy="103" r="3" fill="#3A1D24"/>
+                <circle cx="89" cy="102" r="1" fill="#FFFFFF"/>
+                <circle cx="113" cy="102" r="1" fill="#FFFFFF"/>
+                <!-- Happy Smile -->
+                <path d="M92 117 Q100 125 108 117" fill="none" stroke="#3A1D24" stroke-width="2.2" stroke-linecap="round"/>
+                <!-- Little Gold Sparkles -->
+                <text x="100" y="45" text-anchor="middle" fill="#C5A059" font-size="14">✦</text>
+            </svg>
+        `);
+
+        function createPolaroidPlaceholder(label, symbol) {
+            return "data:image/svg+xml;utf8," + encodeURIComponent(`
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+                    <rect width="400" height="300" fill="#F4EDE2"/>
+                    <rect x="16" y="16" width="368" height="268" rx="12" fill="none" stroke="#C5A059" stroke-width="1.5" stroke-dasharray="6 6"/>
+                    <text x="200" y="135" text-anchor="middle" font-size="42" fill="#C5A059">${symbol}</text>
+                    <text x="200" y="180" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5C323C">${label}</text>
+                </svg>
+            `);
+        }
+
+        // ---------------------------------------------------------------------
+        // 2. INITIALIZATION & LOCAL STORAGE PERSISTENCE
+        // ---------------------------------------------------------------------
+        const BABY_PHOTO_FILE = "WhatsApp Image 2026-12-04 at 7.15.08 PM.jpeg";
+        const GROWN_HER_PHOTO_FILE = "WhatsApp Image 2026-12-04 at 7.33.22 PM.jpeg";
+        const GROWN_HIM_PHOTO_FILE = "WhatsApp Image 2026-12-04 at 7.34.04 PM.jpeg";
+
+        window.addEventListener('DOMContentLoaded', () => {
+            // Load saved baby photo or provided childhood photo
+            const savedBabyPhoto = localStorage.getItem('keepsake_baby_photo');
+            document.getElementById('babyPortraitImg').src = savedBabyPhoto || BABY_PHOTO_FILE;
+
+            // Polaroid 3 ("أجمل صورة في ألبومي كله"): Her childhood photo
+            const savedPolaroid3 = localStorage.getItem('polaroid_3');
+            document.getElementById('polaroidImg3').src = savedPolaroid3 || BABY_PHOTO_FILE;
+
+            // Polaroid 4 ("في كل سنة.. سوا"): Both grown-up photos together (or custom combined photo)
+            const savedCombined4 = localStorage.getItem('polaroid_4_combined');
+            if (savedCombined4) {
+                document.getElementById('polaroid4DualWrap').classList.add('hidden');
+                document.getElementById('polaroid4SingleWrap').classList.remove('hidden');
+                document.getElementById('polaroidImg4').src = savedCombined4;
+            } else {
+                const savedHer = localStorage.getItem('polaroid_4_her');
+                const savedHim = localStorage.getItem('polaroid_4_him');
+                document.getElementById('polaroidImg4Her').src = savedHer || GROWN_HER_PHOTO_FILE;
+                document.getElementById('polaroidImg4Him').src = savedHim || GROWN_HIM_PHOTO_FILE;
+            }
+
+            // Load saved captions
+            ['caption_3', 'caption_4'].forEach(capId => {
+                const savedCap = localStorage.getItem(capId);
+                if (savedCap) document.getElementById(capId).innerText = savedCap;
+            });
+
+            // Load any extra added memories
+            renderSavedExtraMemories();
+
+            // Load saved love letter
+            const savedLetter = localStorage.getItem('keepsake_love_letter');
+            if (savedLetter) {
+                document.getElementById('letterDisplay').innerText = savedLetter;
+            }
+
+            // Start Ambient Gold Dust Particles & Live Countdown
+            initAmbientParticles();
+            startBirthdayCounter();
+        });
+
+        // Toast Helper
+        function showToast(msg) {
+            const toast = document.getElementById('toastBanner');
+            document.getElementById('toastMessage').innerText = msg;
+            toast.classList.remove('opacity-0', '-translate-y-3');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', '-translate-y-3');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 2600);
+        }
+
+        // ---------------------------------------------------------------------
+        // 3. SECRET KEEPSAKE LOCK LOGIC (PIN: 1712)
+        // ---------------------------------------------------------------------
+        let enteredPin = "";
+        const CORRECT_PIN = "1712";
+
+        function updatePinDots() {
+            const dots = document.querySelectorAll('.pin-dot');
+            dots.forEach((dot, idx) => {
+                if (idx < enteredPin.length) {
+                    dot.classList.remove('bg-alabaster');
+                    dot.classList.add('bg-burgundy', 'scale-110');
+                } else {
+                    dot.classList.add('bg-alabaster');
+                    dot.classList.remove('bg-burgundy', 'scale-110');
+                }
+            });
+        }
+
+        function pressKey(digit) {
+            if (enteredPin.length >= 4) return;
+            enteredPin += digit;
+            updatePinDots();
+
+            if (enteredPin.length === 4) {
+                validatePin();
+            }
+        }
+
+        function deleteLastDigit() {
+            if (enteredPin.length === 0) return;
+            enteredPin = enteredPin.slice(0, -1);
+            updatePinDots();
+        }
+
+        function clearPin() {
+            enteredPin = "";
+            updatePinDots();
+            document.getElementById('lockFeedback').innerText = "اكتبي الباسورد عشان تفتحي";
+            document.getElementById('lockFeedback').classList.remove('text-red-700');
+        }
+
+        function toggleHint() {
+            const hint = document.getElementById('hintText');
+            hint.classList.toggle('hidden');
+        }
+
+        function validatePin() {
+            const feedback = document.getElementById('lockFeedback');
+            const lockCard = document.getElementById('lockCard');
+
+            if (enteredPin === CORRECT_PIN) {
+                feedback.innerText = "أهلاً بيكي يا أجمل مواليد ١٧ ديسمبر ✨";
+                feedback.classList.remove('text-red-700');
+                feedback.classList.add('text-burgundy', 'font-bold');
+
+                // Start playing "أنا وهي وزيها مين" immediately inside user gesture
+                startSongPlayback();
+
+                // Smooth transition to Main Surprise Experience
+                setTimeout(() => {
+                    const lockScreen = document.getElementById('lockScreen');
+                    const mainExp = document.getElementById('mainExperience');
+
+                    lockScreen.classList.add('opacity-0', 'scale-95');
+                    setTimeout(() => {
+                        lockScreen.classList.add('hidden');
+                        mainExp.classList.remove('hidden');
+                        requestAnimationFrame(() => {
+                            mainExp.classList.remove('opacity-0');
+                        });
+                        burstConfetti(35);
+                    }, 600);
+                }, 450);
+
+            } else {
+                // Wrong PIN Shake & Sweet Prompt
+                lockCard.classList.remove('animate-shake');
+                void lockCard.offsetWidth; // trigger reflow
+                lockCard.classList.add('animate-shake');
+
+                feedback.innerText = "جربي تاني يا قمر.. تاريخ ميلادك! 🤍";
+                feedback.classList.add('text-red-700');
+
+                setTimeout(() => {
+                    enteredPin = "";
+                    updatePinDots();
+                }, 650);
+            }
+        }
+
+        // Physical Keyboard Support for PIN Entry
+        document.addEventListener('keydown', (e) => {
+            const lockScreen = document.getElementById('lockScreen');
+            if (lockScreen.classList.contains('hidden')) return;
+
+            if (e.key >= '0' && e.key <= '9') {
+                pressKey(e.key);
+            } else if (e.key === 'Backspace') {
+                deleteLastDigit();
+            } else if (e.key === 'Escape') {
+                clearPin();
+            }
+        });
+
+        // ---------------------------------------------------------------------
+        // 4. PHOTO UPLOADS & EDITABLE LOVE LETTER / CAPTIONS
+        // ---------------------------------------------------------------------
+        function handleBabyPhotoChange(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('babyPortraitImg').src = e.target.result;
+                try {
+                    localStorage.setItem('keepsake_baby_photo', e.target.result);
+                } catch (err) { /* Ignore storage quota limits for huge images */ }
+                showToast("تم تحديث صورة الطفولة ✨");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function updatePolaroidPhoto(event, imgId, storageKey) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById(imgId).src = e.target.result;
+                try {
+                    localStorage.setItem(storageKey, e.target.result);
+                } catch (err) {}
+                showToast("تم إضافة الصورة للألبوم 🤍");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function updateDualPolaroidPhoto(event, imgId, storageKey) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById(imgId).src = e.target.result;
+                try {
+                    localStorage.removeItem('polaroid_4_combined');
+                    localStorage.setItem(storageKey, e.target.result);
+                } catch (err) {}
+                showToast("تم تحديث الصورة بنجاح 🤍");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function setCombinedPolaroid4(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('polaroid4DualWrap').classList.add('hidden');
+                document.getElementById('polaroid4SingleWrap').classList.remove('hidden');
+                document.getElementById('polaroidImg4').src = e.target.result;
+                try {
+                    localStorage.setItem('polaroid_4_combined', e.target.result);
+                } catch (err) {}
+                showToast("تم إضافة صورتكم المجمعة للألبوم ❤️");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function addExtraPolaroidMemory(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const extras = JSON.parse(localStorage.getItem('extra_polaroids') || '[]');
+                const newItem = {
+                    id: 'extra_' + Date.now(),
+                    img: e.target.result,
+                    caption: 'ذكرى حلوة من ذكرياتنا 🤍'
+                };
+                extras.push(newItem);
+                try {
+                    localStorage.setItem('extra_polaroids', JSON.stringify(extras));
+                } catch (err) {}
+                appendExtraPolaroidCard(newItem, extras.length);
+                showToast("تمت إضافة الذكرى للألبوم ✨");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function renderSavedExtraMemories() {
+            const extras = JSON.parse(localStorage.getItem('extra_polaroids') || '[]');
+            extras.forEach((item, idx) => appendExtraPolaroidCard(item, idx + 1));
+        }
+
+        function appendExtraPolaroidCard(item, idx) {
+            const grid = document.getElementById('polaroidGrid');
+            const rotateClass = idx % 2 === 1 ? 'sm:-rotate-1' : 'sm:rotate-1';
+            const card = document.createElement('div');
+            card.className = `bg-white p-3.5 pb-6 rounded-2xl shadow-polaroid border border-gold/30 transform ${rotateClass} hover:rotate-0 transition-transform duration-300 relative`;
+            card.innerHTML = `
+                <div class="washi-tape"></div>
+                <div class="relative aspect-[4/3] bg-paper rounded-xl overflow-hidden mb-3 border border-gold/20">
+                    <img src="${item.img}" alt="ذكرى إضافية" class="w-full h-full object-cover" />
+                </div>
+                <div class="px-1">
+                    <span class="text-[11px] font-semibold text-gold block mb-0.5">ذكرى مميزة</span>
+                    <p contenteditable="true" onblur="updateExtraCaption('${item.id}', this.innerText)" class="font-amiri text-lg text-burgundy focus:outline-none focus:bg-blush/20 rounded px-1">${item.caption}</p>
+                </div>
+            `;
+            grid.appendChild(card);
+        }
+
+        function updateExtraCaption(id, text) {
+            const extras = JSON.parse(localStorage.getItem('extra_polaroids') || '[]');
+            const target = extras.find(x => x.id === id);
+            if (target) {
+                target.caption = text.trim();
+                try {
+                    localStorage.setItem('extra_polaroids', JSON.stringify(extras));
+                } catch (err) {}
+            }
+        }
+
+        function saveCaption(key, text) {
+            localStorage.setItem(key, text.trim());
+        }
+
+        // Envelope Open / Close & Edit
+        function openLoveLetter() {
+            document.getElementById('closedEnvelope').classList.add('hidden');
+            const opened = document.getElementById('openedLetter');
+            opened.classList.remove('hidden');
+            opened.classList.add('animate-fade-in');
+        }
+
+        function closeLoveLetter() {
+            document.getElementById('openedLetter').classList.add('hidden');
+            document.getElementById('closedEnvelope').classList.remove('hidden');
+        }
+
+        function toggleEditLetter() {
+            const display = document.getElementById('letterDisplay');
+            const editor = document.getElementById('letterEditor');
+            const textarea = document.getElementById('letterTextarea');
+
+            if (editor.classList.contains('hidden')) {
+                textarea.value = display.innerText.trim();
+                display.classList.add('hidden');
+                editor.classList.remove('hidden');
+                textarea.focus();
+            } else {
+                editor.classList.add('hidden');
+                display.classList.remove('hidden');
+            }
+        }
+
+        function saveLetterText() {
+            const newText = document.getElementById('letterTextarea').value.trim();
+            if (newText) {
+                document.getElementById('letterDisplay').innerText = newText;
+                localStorage.setItem('keepsake_love_letter', newText);
+                showToast("تم حفظ رسالتك بنجاح 💌");
+            }
+            document.getElementById('letterEditor').classList.add('hidden');
+            document.getElementById('letterDisplay').classList.remove('hidden');
+        }
+
+        // ---------------------------------------------------------------------
+        // 5. LIVE DECEMBER 17 COUNTER
+        // ---------------------------------------------------------------------
+        function startBirthdayCounter() {
+            function update() {
+                const now = new Date();
+                const currentYear = now.getFullYear();
+                let target = new Date(currentYear, 11, 17, 0, 0, 0); // Dec 17 (Month is 0-indexed: 11 = Dec)
+
+                const labelEl = document.getElementById('counterLabel');
+
+                // Check if today is December 17
+                if (now.getMonth() === 11 && now.getDate() === 17) {
+                    labelEl.innerText = "🎉 النهاردة عيد ميلادك! كل ثانية وإنتِ طيبة 🎉";
+                    document.getElementById('countDays').innerText = "17";
+                    document.getElementById('countHours').innerText = String(now.getHours()).padStart(2, '0');
+                    document.getElementById('countMinutes').innerText = String(now.getMinutes()).padStart(2, '0');
+                    document.getElementById('countSeconds').innerText = String(now.getSeconds()).padStart(2, '0');
+                    return;
+                }
+
+                // If Dec 17 already passed this year, count to next Dec 17
+                if (now > target) {
+                    target = new Date(currentYear + 1, 11, 17, 0, 0, 0);
+                }
+
+                const diff = target - now;
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const minutes = Math.floor((diff / 1000 / 60) % 60);
+                const seconds = Math.floor((diff / 1000) % 60);
+
+                document.getElementById('countDays').innerText = String(days).padStart(2, '0');
+                document.getElementById('countHours').innerText = String(hours).padStart(2, '0');
+                document.getElementById('countMinutes').innerText = String(minutes).padStart(2, '0');
+                document.getElementById('countSeconds').innerText = String(seconds).padStart(2, '0');
+            }
+
+            update();
+            setInterval(update, 1000);
+        }
+
+        // ---------------------------------------------------------------------
+        // 6. BIRTHDAY CAKE CANDLE & CELEBRATION CONFETTI
+        // ---------------------------------------------------------------------
+        let candleBlown = false;
+
+        function blowOutCandle() {
+            if (candleBlown) return;
+            candleBlown = true;
+
+            const flame = document.getElementById('candleFlame');
+            const smoke = document.getElementById('candleSmoke');
+            const btn = document.getElementById('blowCandleBtn');
+            const instruction = document.getElementById('cakeInstruction');
+            const voucher = document.getElementById('giftVoucher');
+
+            // Extinguish flame & show rising smoke
+            flame.classList.add('hidden');
+            smoke.classList.remove('hidden');
+            smoke.classList.add('smoke-puff');
+
+            instruction.innerText = "يارب كل أمنياتك تتحقق السنة دي ✨";
+            btn.innerText = "كل سنة وأنتِ طيبة 🥳";
+            btn.classList.add('bg-gold', 'text-burgundy');
+            btn.classList.remove('bg-burgundy', 'text-alabaster');
+
+            // Trigger Gold Confetti Burst & Reveal Voucher
+            burstConfetti(80);
+            setTimeout(() => {
+                voucher.classList.remove('hidden');
+            }, 500);
+        }
+
+        // ---------------------------------------------------------------------
+        // 7. AMBIENT GOLD DUST & CONFETTI CANVAS ENGINE
+        // ---------------------------------------------------------------------
+        const canvas = document.getElementById('ambientCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function initAmbientParticles() {
+            particles = [];
+            const count = window.innerWidth < 600 ? 18 : 30;
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    r: Math.random() * 2.5 + 1,
+                    vx: (Math.random() - 0.5) * 0.3,
+                    vy: Math.random() * 0.4 + 0.15,
+                    color: Math.random() > 0.4 ? 'rgba(197, 160, 89, 0.45)' : 'rgba(232, 195, 185, 0.55)',
+                    isConfetti: false
+                });
+            }
+            animateParticles();
+        }
+
+        function burstConfetti(amount) {
+            const colors = ['#C5A059', '#E8C3B9', '#3A1D24', '#DFC48C'];
+            for (let i = 0; i < amount; i++) {
+                particles.push({
+                    x: canvas.width / 2 + (Math.random() - 0.5) * 140,
+                    y: canvas.height / 2,
+                    r: Math.random() * 4 + 2.5,
+                    vx: (Math.random() - 0.5) * 7,
+                    vy: (Math.random() - 0.8) * 8 - 2,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    isConfetti: true,
+                    life: 140
+                });
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+
+                if (p.isConfetti) {
+                    p.vy += 0.15; // gentle gravity
+                    p.life--;
+                    if (p.life <= 0) {
+                        particles.splice(i, 1);
+                        continue;
+                    }
+                } else {
+                    if (p.y > canvas.height) p.y = -5;
+                    if (p.x > canvas.width) p.x = 0;
+                    if (p.x < 0) p.x = canvas.width;
+                }
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.fill();
+            }
+
+            requestAnimationFrame(animateParticles);
+        }
+
+        // ---------------------------------------------------------------------
+        // 8. REAL SONG PLAYBACK ("أنا وهي وزيها مين" from video_1.mp4 / song.mp3)
+        // ---------------------------------------------------------------------
+        // 8. REAL SONG PLAYBACK ("أنا وهي وزيها مين") + GENTLE FALLBACK MELODY
+        // ---------------------------------------------------------------------
+        const songPlayer = document.getElementById('bgSongPlayer');
+        let isSongPlaying = false;
+        let hasValidVideoSource = false;
+        let fallbackAudioCtx = null;
+        let fallbackInterval = null;
+        let isFallbackPlaying = false;
+
+        if (songPlayer) {
+            songPlayer.addEventListener('loadeddata', () => {
+                if (songPlayer.readyState >= 2) {
+                    hasValidVideoSource = true;
+                }
+            });
+            songPlayer.addEventListener('error', () => {
+                hasValidVideoSource = false;
+            }, true);
+        }
+
+        function startFallbackMelody() {
+            if (isFallbackPlaying) return;
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!fallbackAudioCtx) fallbackAudioCtx = new AudioCtx();
+                if (fallbackAudioCtx.state === 'suspended') fallbackAudioCtx.resume();
+
+                // Soft romantic music-box notes
+                const notes = [392.00, 440.00, 493.88, 523.25, 493.88, 440.00, 392.00, 329.63];
+                let step = 0;
+
+                const playNote = () => {
+                    if (!isFallbackPlaying || !fallbackAudioCtx) return;
+                    const now = fallbackAudioCtx.currentTime;
+                    const osc = fallbackAudioCtx.createOscillator();
+                    const gain = fallbackAudioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(notes[step % notes.length], now);
+                    gain.gain.setValueAtTime(0.001, now);
+                    gain.gain.exponentialRampToValueAtTime(0.06, now + 0.08);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.1);
+                    osc.connect(gain);
+                    gain.connect(fallbackAudioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 1.15);
+                    step++;
+                };
+
+                isFallbackPlaying = true;
+                playNote();
+                fallbackInterval = setInterval(playNote, 650);
+            } catch (e) {}
+        }
+
+        function stopFallbackMelody() {
+            isFallbackPlaying = false;
+            if (fallbackInterval) {
+                clearInterval(fallbackInterval);
+                fallbackInterval = null;
+            }
+        }
+
+        function startSongPlayback() {
+            const disc = document.getElementById('vinylDisc');
+            const subText = document.getElementById('musicSubText');
+
+            if (songPlayer) {
+                songPlayer.muted = false;
+                songPlayer.volume = 0.95;
+                const playPromise = songPlayer.play();
+
+                if (playPromise !== undefined) {
+                    playPromise.then(() => {
+                        stopFallbackMelody();
+                        isSongPlaying = true;
+                        hasValidVideoSource = true;
+                        disc.classList.add('vinyl-spinning');
+                        subText.innerText = "شغالة دلوقتي... ♫";
+                    }).catch(() => {
+                        // Video file not found in sandbox/preview yet: play gentle melody & prompt file selection
+                        startFallbackMelody();
+                        isSongPlaying = true;
+                        disc.classList.add('vinyl-spinning');
+                        subText.innerText = "اختاري ملف الفيديو من (الأغنية ♫)";
+                    });
+                    return;
+                }
+            }
+
+            startFallbackMelody();
+            isSongPlaying = true;
+            disc.classList.add('vinyl-spinning');
+            subText.innerText = "شغالة دلوقتي... ♫";
+        }
+
+        function toggleSong() {
+            const disc = document.getElementById('vinylDisc');
+            const subText = document.getElementById('musicSubText');
+
+            if (isSongPlaying) {
+                if (songPlayer && !songPlayer.paused) songPlayer.pause();
+                stopFallbackMelody();
+                isSongPlaying = false;
+                disc.classList.remove('vinyl-spinning');
+                subText.innerText = "متوقفة مؤقتاً";
+            } else {
+                startSongPlayback();
+            }
+        }
+
+        function handleCustomSongUpload(event) {
+            const file = event.target.files[0];
+            if (!file || !songPlayer) return;
+            stopFallbackMelody();
+            const objectUrl = URL.createObjectURL(file);
+            songPlayer.src = objectUrl;
+            songPlayer.load();
+            hasValidVideoSource = true;
+            document.getElementById('pickSongLabel').innerText = "تم ✓";
+            startSongPlayback();
+            showToast("تم تشغيل أغنية أنا وهي وزيها مين ♫");
+        }
+    </script>
+</body>
+</html>
